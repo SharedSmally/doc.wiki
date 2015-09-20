@@ -52,11 +52,56 @@ Remove all of the callbacks from a list.</td></tr>
 Determine if the callbacks have already been called at least once.</td></tr>
 <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">callbacks.has()</a></td><td>
 Determine whether or not the list has any callbacks attached. If a callback is provided as an argument, determine whether it is in a list.</td></tr>
-
-
 <table>
+
  * Deferred Object
+<table>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">jQuery.Deferred()</a></td><td>
+A factory function that returns a chainable utility object with methods to register multiple callbacks into callback queues, invoke callback queues, and relay the success or failure state of any synchronous or asynchronous function.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">jQuery.when()</a></td><td>
+Provides a way to execute callback functions based on one or more objects, usually Deferred objects that represent asynchronous events.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.promise()</a></td><td>
+Return a Promise object to observe when all actions of a certain type bound to the collection, queued or not, have finished.</td></tr>
+
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.always()</a></td><td>
+Add handlers to be called when the Deferred object is either resolved or rejected.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.done()</a></td><td>
+Add handlers to be called when the Deferred object is resolved.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.fail()</a></td><td>
+Add handlers to be called when the Deferred object is rejected.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.progress()</a></td><td>
+Add handlers to be called when the Deferred object generates progress notifications.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.then()</a></td><td>
+Add handlers to be called when the Deferred object is resolved, rejected, or still in progress.</td></tr>
+
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.notify()</a></td><td>
+Call the progressCallbacks on a Deferred object with the given args.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.notifyWith()</a></td><td>
+Call the progressCallbacks on a Deferred object with the given context and args.</td></tr>
+
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.reject()</a></td><td>
+Reject a Deferred object and call any failCallbacks with the given args.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.rejectWith()</a></td><td>
+Reject a Deferred object and call any failCallbacks with the given context and args.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.resolve()</a></td><td>
+Resolve a Deferred object and call any doneCallbacks with the given args.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.resolveWith()</a></td><td>
+Resolve a Deferred object and call any doneCallbacks with the given context and args.</td></tr>
+
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.isRejected()</a></td><td>
+Determine whether a Deferred object has been rejected.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.isResolved()</a></td><td>
+Determine whether a Deferred object has been resolved.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.pipe()</a></td><td>
+Utility method to filter and/or chain Deferreds.</td></tr>
+
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.promise()</a></td><td>
+Return a Deferred’s Promise object.</td></tr>
+<tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.state()</a></td><td>
+Determine the current state of a Deferred object.</td></tr>
+</table>
  * Ajax
+
  * Selector
 ##jQuery UI
 
