@@ -14,8 +14,9 @@
 
 ## Projects & Tasks
 Every Gradle build is made up of one or more _projects_ and  a list of related _tasks_(similar to Ant _target_). When run a Gradle build using **gradle** command, it looks for file **_build.gradle_** (groovy build script DSL) in current directory. <br/><br/>
-Example:
-    //simple task: called when running <b>gradle hello</b>
+Example: Run command: <b>gradle hello</b>
+
+    //simple task: 
     task hello {
         doLast {
             println 'Hello world!'
