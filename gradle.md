@@ -19,7 +19,8 @@ Every Gradle build is made up of one or more _**projects**_ and  each project is
 For most build, 4 basic tasks are defined:_compile_, _compileTest_, _test_, _dist_. Both _dist_ and _test_ depend on the _compile_ task.![Build Task Dependency](https://docs.gradle.org/current/userguide/img/commandLineTutorialTasks.png)
 
 
-See <a href="gradle_task">Examples</a> or <a href="https://docs.gradle.org/current/userguide/tutorial_using_tasks.html">Task guide</a> for details.
+See <a href="gradle_project">Project</a>, <a href="gradle_task">Task</a>, <a href="https://docs.gradle.org/current/userguide/writing_build_scripts.html">Project guide</a>, or <a href="https://docs.gradle.org/current/userguide/tutorial_using_tasks.html">Task guide</a> for details.
+
 ## Plugins
 A _**plugin**_ is an extension to Gradle which configures the project in some way, typically by adding some pre-configured tasks which together do something useful. The source code are in src/main/_lang/package_name_. Some common Plugins:
 * <a href="https://plugins.gradle.org/">Gradle Plugins</a>
@@ -150,4 +151,3 @@ build.gradle for a jar project:
            }
         }
     }
-
