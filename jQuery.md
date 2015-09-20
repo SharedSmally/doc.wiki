@@ -7,7 +7,7 @@
 ##jQuery
  * Core
    <table>
-     <tr><td><a href="http://api.jquery.com/jQuery/" >jQuery()</a></td><td>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">jQuery()</a></td><td>
 Return a collection of matched elements either found in the DOM based on passed argument(s) or created by passing an HTML string.</td></tr>
      <tr><td>jQuery.holdReady()</td><td>
 Holds or releases the execution of jQuery’s ready event.</td></tr>
