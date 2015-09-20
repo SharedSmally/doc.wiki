@@ -110,7 +110,7 @@ Example:
 
 ###Default tasks
 
-    // gradle -q
+    // gradle -q: same as  gradle clean run
     defaultTasks 'clean', 'run'
     task clean << {
         println 'Default Cleaning!'
