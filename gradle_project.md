@@ -62,6 +62,7 @@ Local variables are declared with the def keyword. They are only visible in the 
 
 ###Extra properties
 Gradle can hold extra user-defined properties. This includes projects, tasks, and source sets. Extra properties can be added, read and set via the owning object's ext property. Alternatively, an ext block can be used to add multiple properties at once.
+
     ext {
         springVersion = "3.1.0.RELEASE"
         emailNotification = "build@master.org"
@@ -77,4 +78,86 @@ Gradle can hold extra user-defined properties. This includes projects, tasks, an
         println springVersion
         println emailNotification
         sourceSets.matching { it.purpose == "production" }.each { println it.name }
+    }
+
+###Configuring arbitrary objects
+You can configure arbitrary objects in the following very readable way.
+
+    task configure << {
+        def pos = configure(new java.text.FieldPosition(10)) {
+            beginIndex = 1
+            endIndex = 5
+        }
+        println pos.beginIndex
+        println pos.endIndex
+    }
+
+###Configuring arbitrary objects using an external script
+You can also configure arbitrary objects using an external script.
+   
+    //build.gradle
+    task configure << {
+         def pos = new java.text.FieldPosition(10)
+         // Apply the script
+         apply from: 'other.gradle', to: pos
+         println pos.beginIndex
+         println pos.endIndex
+    }
+
+    other.gradle
+    // Set properties.
+    beginIndex = 1
+    endIndex = 5
+
+### Groovy features
+Groovy adds lots of useful methods to the standard Java classes. For example, Iterable gets an each method, which iterates over the elements of the Iterable:
+
+    // Iterable gets an each() method
+    configurations.runtime.each { File f -> println f }
+
+Groovy automatically converts a property reference into a call to the appropriate getter or setter method.
+
+    // Using a getter method
+    println project.buildDir
+    println getProject().getBuildDir()
+
+    // Using a setter method
+    project.buildDir = 'target'
+    getProject().setBuildDir('target')
+
+Optional parentheses on method calls
+
+    test.systemProperty 'some.prop', 'value'
+    test.systemProperty('some.prop', 'value')
+
+Map and List literal
+
+    // List literal
+    test.includes = ['org/gradle/api/**', 'org/gradle/internal/**']
+
+    List<String> list = new ArrayList<String>()
+    list.add('org/gradle/api/**')
+    list.add('org/gradle/internal/**')
+    test.includes = list
+
+    // Map literal.
+    Map<String, String> map = [key1:'value1', key2: 'value2']
+
+    // Groovy coerced named arguments into a single map argument
+    apply plugin: 'java'
+
+Closures as the last parameter in a method: the closure can be placed after the method call:
+ 
+    repositories {
+         println "in a closure"
+    }
+    repositories() { println "in a closure" }
+    repositories({ println "in a closure" })
+
+Closure delegate:Each closure has a delegate object, which Groovy uses to look up variable and method references which are not local variables or parameters of the closure. Gradle uses this for configuration closures, where the delegate object is set to the object to be configured.
+
+    dependencies {
+        assert delegate == project.dependencies
+        testCompile('junit:junit:4.12')
+        delegate.testCompile('junit:junit:4.12')
     }
