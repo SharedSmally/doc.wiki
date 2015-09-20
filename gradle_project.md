@@ -46,3 +46,20 @@ For each project in the build, Gradle creates an object of type Project and asso
 <td><a class="ulink" href="https://docs.gradle.org/current/javadoc/org/gradle/api/AntBuilder.html" target="_top"><code class="classname">AntBuilder</code></a></td>
 <td>An <code class="classname">AntBuilder</code> instance</td>
 </tr></table></div></div></div></div>
+
+##Gradle Script
+When Gradle executes a script, it compiles the script into a class which implements <a class="ulink" href="https://docs.gradle.org/current/dsl/org.gradle.api.Script.html" target="_top">Script</a>. This means that all of the properties and methods declared by the Script interface are available in your script.
+
+There are two kinds of variables that can be declared in a build script: local variables and extra properties.
+
+* Local variables
+Local variables are declared with the def keyword. They are only visible in the scope where they have been declared. <br/>
+
+
+    def dest = "dest"
+    task copy(type: Copy) {
+        from "source"
+        into dest
+    }
+
+
