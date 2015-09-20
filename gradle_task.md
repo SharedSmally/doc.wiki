@@ -121,3 +121,20 @@ Example:
     task other << {
         println "I'm not a default task!"
     }
+
+###Configure by DAG
+ 
+    //gradle -q distribution    or     gradle -q release
+    task distribution << {
+        println "We build the zip with version=$version"
+    }
+    task release(dependsOn: 'distribution') << {
+        println 'We release now'
+    }
+    gradle.taskGraph.whenReady {taskGraph ->
+        if (taskGraph.hasTask(release)) {
+            version = '1.0'
+        } else {
+            version = '1.0-SNAPSHOT'
+        }
+    }
