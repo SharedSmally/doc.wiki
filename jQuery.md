@@ -92,8 +92,10 @@ Execute all handlers and behaviors attached to the matched elements for the give
 Execute all handlers attached to an element for an event.</td></tr>
 <table>
 
+ * DOM
+
  * Event    
-    * Event Object
+   Event Object
 <table>
      <tr><td><a href="" target="_top">event.target</a></td><td>
 The DOM element that initiated the event.</td></tr>
@@ -137,7 +139,7 @@ Returns whether event.stopPropagation() was ever called on this event object.</t
 
 </table>
 
-    * Document Loading Events
+   Document Loading Events
 <table>
      <tr><td><a href="" target="_top">.load()</a></td><td>
 Bind an event handler to the “load” JavaScript event.</td></tr>
@@ -147,7 +149,7 @@ Specify a function to execute when the DOM is fully loaded.</td></tr>
 Bind an event handler to the “unload” JavaScript event.</td></tr>
 </table>
 
-    * Form Events
+   Form Events
 <table>
      <tr><td><a href="" target="_top">.blur()</a></td><td>
 Bind an event handler to the “blur” JavaScript event, or trigger that event on an element.</td></tr>
@@ -165,7 +167,7 @@ Bind an event handler to the “select” JavaScript event, or trigger that even
 Bind an event handler to the “submit” JavaScript event, or trigger that event on an element.</td></tr>
 </table>
 
-    * Keyboard Events
+   Keyboard Events
 <table>
      <tr><td><a href="" target="_top">.keydown()</a></td><td>
 Bind an event handler to the “keydown” JavaScript event, or trigger that event on an element.</td></tr>
@@ -174,7 +176,8 @@ Bind an event handler to the “keypress” JavaScript event, or trigger that ev
      <tr><td><a href="" target="_top">.keyup()</a></td><td>
 Bind an event handler to the “keyup” JavaScript event, or trigger that event on an element.</td></tr>
 </table>
-    * Mouse Events
+
+   Mouse Events
 <table>
      <tr><td><a href="" target="_top">.click()</a></td><td>
 Bind an event handler to the “click” JavaScript event, or trigger that event on an element.</td></tr>
@@ -201,9 +204,9 @@ Bind an event handler to the “mouseup” JavaScript event, or trigger that eve
 Bind two or more handlers to the matched elements, to be executed on alternate clicks.</td></tr>
 </table>
 
- * DOM
 
- * CSS
+
+* CSS
 <table>
      <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.css()</a></td><td>
 Get the value of a computed style property for the first element in the set of matched elements or set one or more CSS properties for every matched element.</td></tr>
@@ -371,5 +374,4 @@ Encode a set of form elements as an array of names and values.</td></tr>
 
  * Selector
 ##jQuery UI
-
 
