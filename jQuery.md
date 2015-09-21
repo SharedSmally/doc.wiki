@@ -59,8 +59,38 @@ Show or manipulate the queue of functions to be executed on the matched elements
 Store arbitrary data associated with the matched elements or return the value at the named data store for the first element in the set of matched elements.</td></tr>
      <tr><td><a href="" target="_top">.removeData()</a></td><td>
 Remove a previously-stored piece of data.</td></tr>
-
 </table>
+
+ * Binding
+<table>
+     <tr><td><a href="" target="_top">jQuery.proxy()</a></td><td>
+Takes a function and returns a new one that will always have a particular context.</td></tr>
+
+     <tr><td><a href="" target="_top">.bind()</a></td><td>
+Attach a handler to an event for the elements.</td></tr>
+     <tr><td><a href="" target="_top">.unbind()</a></td><td>
+Remove a previously-attached event handler from the elements.</td></tr>
+     <tr><td><a href="" target="_top">.delegate()</a></td><td>
+Attach a handler to one or more events for all elements that match the selector, now or in the future, based on a specific set of root elements.</td></tr>
+     <tr><td><a href="" target="_top">.undelegate()</a></td><td>
+Remove a handler from the event for all elements which match the current selector, based upon a specific set of root elements.</td></tr>
+
+     <tr><td><a href="" target="_top">.die()</a></td><td>
+Remove event handlers previously attached using .live() from the elements.</td></tr>
+     <tr><td><a href="" target="_top">.live()</a></td><td>
+Attach an event handler for all elements which match the current selector, now and in the future.</td></tr>
+     <tr><td><a href="" target="_top">.off()</a></td><td>
+Remove an event handler.</td></tr>
+     <tr><td><a href="" target="_top">.on()</a></td><td>
+Attach an event handler function for one or more events to the selected elements.</td></tr>
+     <tr><td><a href="" target="_top">.one()</a></td><td>
+Attach a handler to an event for the elements. The handler is executed at most once per element per event type.</td></tr>
+
+     <tr><td><a href="" target="_top">.trigger()</a></td><td>
+Execute all handlers and behaviors attached to the matched elements for the given event type.</td></tr>
+     <tr><td><a href="" target="_top">.triggerHandler()</a></td><td>
+Execute all handlers attached to an element for an event.</td></tr>
+<table>
 
  * Event    
    <table>
@@ -115,6 +145,20 @@ Specify a function to execute when the DOM is fully loaded.</td></tr>
 Bind an event handler to the “unload” JavaScript event.</td></tr>
 
    <tr><td>   Form Events</td></tr>
+     <tr><td><a href="" target="_top">.blur()</a></td><td>
+Bind an event handler to the “blur” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.change()</a></td><td>
+Bind an event handler to the “change” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.focus()</a></td><td>
+Bind an event handler to the “focus” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.focusin()</a></td><td>
+Bind an event handler to the “focusin” event.</td></tr>
+     <tr><td><a href="" target="_top">.focusout()</a></td><td>
+Bind an event handler to the “focusout” JavaScript event.</td></tr>
+     <tr><td><a href="" target="_top">.select()</a></td><td>
+Bind an event handler to the “select” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.submit()</a></td><td>
+Bind an event handler to the “submit” JavaScript event, or trigger that event on an element.</td></tr>
 
    <tr><td>   Key Events</td></tr>
 
@@ -246,6 +290,7 @@ Return a Deferred’s Promise object.</td></tr>
 <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">deferred.state()</a></td><td>
 Determine the current state of a Deferred object.</td></tr>
 </table>
+
  * Ajax
 
  * Selector
