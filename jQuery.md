@@ -16,8 +16,27 @@ Relinquish jQuery’s control of the $ variable.</td></tr>
      <tr><td>jQuery.when()</td><td>
 Provides a way to execute callback functions based on one or more objects, usually Deferred objects that represent asynchronous events.</td></tr>
    </table>
+
  * Attribute
+   <table>
+     <tr><td><a href="" target="_top">.html()</a></td><td>
+Get the HTML contents of the first element in the set of matched elements or set the HTML contents of every matched element.</td></tr>
+
+     <tr><td><a href="" target="_top">.attr()</a></td><td>
+Get the value of an attribute for the first element in the set of matched elements or set one or more attributes for every matched element.</td></tr>
+     <tr><td><a href="" target="_top">.val()</a></td><td>
+Get the current value of the first element in the set of matched elements or set the value of every matched element.</td></tr>
+     <tr><td><a href="" target="_top">.removeAttr()</a></td><td>
+Remove an attribute from each element in the set of matched elements.</td></tr>
+
+     <tr><td><a href="" target="_top">.prop()</a></td><td>
+Get the value of a property for the first element in the set of matched elements or set one or more properties for every matched element.</td></tr>
+     <tr><td><a href="" target="_top">.removeProp()</a></td><td>
+Remove a property for the set of matched elements.</td></tr>
+</table>
+
  * Event
+
  * DOM
 
  * CSS
