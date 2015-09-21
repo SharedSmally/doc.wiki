@@ -19,7 +19,49 @@ Provides a way to execute callback functions based on one or more objects, usual
  * Attribute
  * Event
  * DOM
+
  * CSS
+<table>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.css()</a></td><td>
+Get the value of a computed style property for the first element in the set of matched elements or set one or more CSS properties for every matched element.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">jQuery.cssHooks</a></td><td>
+Hook directly into jQuery to override how particular CSS properties are retrieved or set, normalize CSS property naming, or create custom properties.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">jQuery.cssNumber</a></td><td>
+An object containing all CSS properties that may be used without a unit. The .css() method uses this object to see if it may append px to unitless values.</td></tr>
+
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.addClass()</a></td><td>
+Adds the specified class(es) to each element in the set of matched elements.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.removeClass()</a></td><td>
+Remove a single class, multiple classes, or all classes from each element in the set of matched elements.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.hasClass()</a></td><td>
+Determine whether any of the matched elements are assigned the given class.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.toggleClass()</a></td><td>
+Add or remove one or more classes from each element in the set of matched elements, depending on either the class’s presence or the value of the state argument.</td></tr>
+
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.offset()</a></td><td>
+Get the current coordinates of the first element, or set the coordinates of every element, in the set of matched elements, relative to the document.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.position()</a></td><td>
+Get the current coordinates of the first element in the set of matched elements, relative to the offset parent.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.height()</a></td><td>
+Get the current computed height for the first element in the set of matched elements or set the height of every matched element.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.width()</a></td><td>
+Get the current computed width for the first element in the set of matched elements or set the width of every matched element.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.innerHeight()</a></td><td>
+Get the current computed inner height (including padding but not border) for the first element in the set of matched elements or set the inner height of every matched element.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.innerWidth()</a></td><td>
+Get the current computed inner width (including padding but not border) for the first element in the set of matched elements or set the inner width of every matched element.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.outerHeight()</a></td><td>
+Get the current computed height for the first element in the set of matched elements, including padding, border, and optionally margin. Returns a number (without “px”) representation of the value or null if called on an empty set of elements.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.outerWidth()</a></td><td>
+Get the current computed width for the first element in the set of matched elements, including padding and border.</td></tr>
+
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.scrollLeft()</a></td><td>
+Get the current horizontal position of the scroll bar for the first element in the set of matched elements or set the horizontal position of the scroll bar for every matched element.</td></tr>
+     <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">.scrollTop()</a></td><td>
+Get the current vertical position of the scroll bar for the first element in the set of matched elements or set the vertical position of the scroll bar for every matched element.</td></tr>
+
+</table>
+
  * Callback Object
 <table>
 <tr><td><a href="http://api.jquery.com/jQuery/" target="_top">jQuery.Callbacks()</a></td><td>
