@@ -62,9 +62,9 @@ Remove a previously-stored piece of data.</td></tr>
 
 </table>
 
- * Event
-    * Event Object
+ * Event    
    <table>
+     <tr><td>Event Object</td></tr>
      <tr><td><a href="" target="_top">event.target</a></td><td>
 The DOM element that initiated the event.</td></tr>
      <tr><td><a href="" target="_top">event.currentTarget</a></td><td>
@@ -104,6 +104,21 @@ Returns whether event.preventDefault() was ever called on this event object.</td
 Returns whether event.stopImmediatePropagation() was ever called on this event object.</td></tr>
      <tr><td><a href="" target="_top">event.isPropagationStopped()</a></td><td>
 Returns whether event.stopPropagation() was ever called on this event object.</td></tr>
+
+
+   <tr><td>Document Load</td></tr>
+     <tr><td><a href="" target="_top">.load()</a></td><td>
+Bind an event handler to the “load” JavaScript event.</td></tr>
+     <tr><td><a href="" target="_top">.ready()</a></td><td>
+Specify a function to execute when the DOM is fully loaded.</td></tr>
+     <tr><td><a href="" target="_top">.unload()</a></td><td>
+Bind an event handler to the “unload” JavaScript event.</td></tr>
+
+   <tr><td>   Form Events</td></tr>
+
+   <tr><td>   Key Events</td></tr>
+
+   <tr><td>   Mouse Events</td></tr>
 
 </table>
 
