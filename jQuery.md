@@ -93,8 +93,8 @@ Execute all handlers attached to an element for an event.</td></tr>
 <table>
 
  * Event    
-   <table>
-     <tr><td>Event Object</td></tr>
+    * Event Object
+<table>
      <tr><td><a href="" target="_top">event.target</a></td><td>
 The DOM element that initiated the event.</td></tr>
      <tr><td><a href="" target="_top">event.currentTarget</a></td><td>
@@ -135,16 +135,20 @@ Returns whether event.stopImmediatePropagation() was ever called on this event o
      <tr><td><a href="" target="_top">event.isPropagationStopped()</a></td><td>
 Returns whether event.stopPropagation() was ever called on this event object.</td></tr>
 
+</table>
 
-   <tr><td>Document Load</td></tr>
+    * Document Loading Events
+<table>
      <tr><td><a href="" target="_top">.load()</a></td><td>
 Bind an event handler to the “load” JavaScript event.</td></tr>
      <tr><td><a href="" target="_top">.ready()</a></td><td>
 Specify a function to execute when the DOM is fully loaded.</td></tr>
      <tr><td><a href="" target="_top">.unload()</a></td><td>
 Bind an event handler to the “unload” JavaScript event.</td></tr>
+</table>
 
-   <tr><td>   Form Events</td></tr>
+    * Form Events
+<table>
      <tr><td><a href="" target="_top">.blur()</a></td><td>
 Bind an event handler to the “blur” JavaScript event, or trigger that event on an element.</td></tr>
      <tr><td><a href="" target="_top">.change()</a></td><td>
@@ -159,11 +163,42 @@ Bind an event handler to the “focusout” JavaScript event.</td></tr>
 Bind an event handler to the “select” JavaScript event, or trigger that event on an element.</td></tr>
      <tr><td><a href="" target="_top">.submit()</a></td><td>
 Bind an event handler to the “submit” JavaScript event, or trigger that event on an element.</td></tr>
+</table>
 
-   <tr><td>   Key Events</td></tr>
+    * Keyboard Events
+<table>
+     <tr><td><a href="" target="_top">.keydown()</a></td><td>
+Bind an event handler to the “keydown” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.keypress()</a></td><td>
+Bind an event handler to the “keypress” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.keyup()</a></td><td>
+Bind an event handler to the “keyup” JavaScript event, or trigger that event on an element.</td></tr>
+</table>
+    * Mouse Events
+<table>
+     <tr><td><a href="" target="_top">.click()</a></td><td>
+Bind an event handler to the “click” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.dblclick()</a></td><td>
+Bind an event handler to the “dblclick” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.hover()</a></td><td>
+Bind one or two handlers to the matched elements, to be executed when the mouse pointer enters and leaves the elements.</td></tr>
+     <tr><td><a href="" target="_top">.mousedown()</a></td><td>
+Bind an event handler to the “mousedown” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.mouseenter()</a></td><td>
+Bind an event handler to be fired when the mouse enters an element, or trigger that handler on an element.</td></tr>
+     <tr><td><a href="" target="_top">.mouseleave()</a></td><td>
+Bind an event handler to be fired when the mouse leaves an element, or trigger that handler on an element.</td></tr>
+     <tr><td><a href="" target="_top">.mousemove()</a></td><td>
+Bind an event handler to the “mousemove” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.mouseout()</a></td><td>
+Bind an event handler to the “mouseout” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.mouseover()</a></td><td>
+Bind an event handler to the “mouseover” JavaScript event, or trigger that event on an element.</td></tr>
+     <tr><td><a href="" target="_top">.mouseup()</a></td><td>
+Bind an event handler to the “mouseup” JavaScript event, or trigger that event on an element.</td></tr>
 
-   <tr><td>   Mouse Events</td></tr>
-
+     <tr><td><a href="" target="_top">.toggle()</a></td><td>
+Bind two or more handlers to the matched elements, to be executed on alternate clicks.</td></tr>
 </table>
 
  * DOM
