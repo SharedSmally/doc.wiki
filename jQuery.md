@@ -327,6 +327,47 @@ Determine the current state of a Deferred object.</td></tr>
 </table>
 
  * Ajax
+<table>
+     <tr><td><a href="" target="_top">.ajaxComplete()</a></td><td>
+Register a handler to be called when Ajax requests complete. This is an AjaxEvent.</td></tr>
+     <tr><td><a href="" target="_top">.ajaxError()</a></td><td>
+Register a handler to be called when Ajax requests complete with an error. This is an Ajax Event.</td></tr>
+     <tr><td><a href="" target="_top">.ajaxSend()</a></td><td>
+Attach a function to be executed before an Ajax request is sent. This is an Ajax Event.</td></tr>
+     <tr><td><a href="" target="_top">.ajaxStart()</a></td><td>
+Register a handler to be called when the first Ajax request begins. This is an Ajax Event.</td></tr>
+     <tr><td><a href="" target="_top">.ajaxStop()</a></td><td>
+Register a handler to be called when all Ajax requests have completed. This is an Ajax Event.</td></tr>
+     <tr><td><a href="" target="_top">.ajaxSuccess()</a></td><td>
+Attach a function to be executed whenever an Ajax request completes successfully. This is an Ajax Event.</td></tr>
+
+     <tr><td><a href="" target="_top">jQuery.ajaxPrefilter()</a></td><td>
+Handle custom Ajax options or modify existing options before each request is sent and before they are processed by $.ajax().</td></tr>
+     <tr><td><a href="" target="_top">jQuery.ajaxSetup()</a></td><td>
+Set default values for future Ajax requests. Its use is not recommended.</td></tr>
+     <tr><td><a href="" target="_top">jQuery.ajaxTransport()</a></td><td>
+Creates an object that handles the actual transmission of Ajax data.</td></tr>
+     <tr><td><a href="" target="_top">jQuery.ajax()</a></td><td>
+Perform an asynchronous HTTP (Ajax) request.</td></tr>
+     <tr><td><a href="" target="_top">jQuery.get()</a></td><td>
+Load data from the server using a HTTP GET request.</td></tr>
+     <tr><td><a href="" target="_top">jQuery.getJSON()</a></td><td>
+Load JSON-encoded data from the server using a GET HTTP request.</td></tr>
+     <tr><td><a href="" target="_top">jQuery.getScript()</a></td><td>
+Load a JavaScript file from the server using a GET HTTP request, then execute it.</td></tr>
+     <tr><td><a href="" target="_top">jQuery.post()</a></td><td>
+Load data from the server using a HTTP POST request.</td></tr>
+     <tr><td><a href="" target="_top">jQuery.param()</a></td><td>
+Create a serialized representation of an array, a plain object, or a jQuery object suitable for use in a URL query string or Ajax request. In case a jQuery object is passed, it should contain input elements with name/value properties.</td></tr>
+
+     <tr><td><a href="" target="_top">.load()</a></td><td>
+Load data from the server and place the returned HTML into the matched element.</td></tr>
+     <tr><td><a href="" target="_top">.serialize()</a></td><td>
+Encode a set of form elements as a string for submission.</td></tr>
+     <tr><td><a href="" target="_top">.serializeArray()</a></td><td>
+Encode a set of form elements as an array of names and values.</td></tr>
+
+<table>
 
  * Selector
 ##jQuery UI
