@@ -35,6 +35,33 @@ Get the value of a property for the first element in the set of matched elements
 Remove a property for the set of matched elements.</td></tr>
 </table>
 
+ * Data
+   <table>
+     <tr><td><a href="" target="_top">jQuery.data()</a></td><td>
+Store arbitrary data associated with the specified element and/or return the value that was set.</td></tr>
+     <tr><td><a href="" target="_top">jQuery.hasData()</a></td><td>
+Determine whether an element has any jQuery data associated with it.</td></tr>
+     <tr><td><a href="" target="_top">jQuery.removeData()</a></td><td>
+Remove a previously-stored piece of data.</td></tr>
+     <tr><td><a href="" target="_top">jQuery.dequeue()</a></td><td>
+Execute the next function on the queue for the matched element.</td></tr>
+     <tr><td><a href="" target="_top">jQuery.queue()</a></td><td>
+Show or manipulate the queue of functions to be executed on the matched element.</td></tr>
+
+     <tr><td><a href="" target="_top">.clearQueue()</a></td><td>
+Remove from the queue all items that have not yet been run.</td></tr>
+     <tr><td><a href="" target="_top">.dequeue()</a></td><td>
+Execute the next function on the queue for the matched elements.</td></tr>
+     <tr><td><a href="" target="_top">.queue()</a></td><td>
+Show or manipulate the queue of functions to be executed on the matched elements.</td></tr>
+
+     <tr><td><a href="" target="_top">.data()</a></td><td>
+Store arbitrary data associated with the matched elements or return the value at the named data store for the first element in the set of matched elements.</td></tr>
+     <tr><td><a href="" target="_top">.removeData()</a></td><td>
+Remove a previously-stored piece of data.</td></tr>
+
+</table>
+
  * Event
 
  * DOM
