@@ -63,6 +63,49 @@ Remove a previously-stored piece of data.</td></tr>
 </table>
 
  * Event
+    * Event Object
+   <table>
+     <tr><td><a href="" target="_top">event.target</a></td><td>
+The DOM element that initiated the event.</td></tr>
+     <tr><td><a href="" target="_top">event.currentTarget</a></td><td>
+The current DOM element within the event bubbling phase.</td></tr>
+     <tr><td><a href="" target="_top">event.delegateTarget</a></td><td>
+The element where the currently-called jQuery event handler was attached.</td></tr>
+     <tr><td><a href="" target="_top">event.relatedTarget</a></td><td>
+The other DOM element involved in the event, if any.</td></tr>
+     <tr><td><a href="" target="_top">event.data</a></td><td>
+An optional object of data passed to an event method when the current executing handler is bound.</td></tr>
+     <tr><td><a href="" target="_top">event.metaKey</a></td><td>
+Indicates whether the META key was pressed when the event fired.</td></tr>
+     <tr><td><a href="" target="_top">event.namespace</a></td><td>
+The namespace specified when the event was triggered.</td></tr>
+     <tr><td><a href="" target="_top">event.pageX</a></td><td>
+The mouse position relative to the left edge of the document.</td></tr>
+     <tr><td><a href="" target="_top">event.pageY</a></td><td>
+The mouse position relative to the top edge of the document.</td></tr>
+     <tr><td><a href="" target="_top">event.result</a></td><td>
+The last value returned by an event handler that was triggered by this event, unless the value was undefined.</td></tr>
+     <tr><td><a href="" target="_top">event.timeStamp</a></td><td>
+The difference in milliseconds between the time the browser created the event and January 1, 1970.</td></tr>
+     <tr><td><a href="" target="_top">event.type</a></td><td>
+Describes the nature of the event.</td></tr>
+     <tr><td><a href="" target="_top">event.which</a></td><td>
+For key or mouse events, this property indicates the specific key or button that was pressed.</td></tr>
+
+     <tr><td><a href="" target="_top">event.preventDefault()</a></td><td>
+If this method is called, the default action of the event will not be triggered.</td></tr>
+     <tr><td><a href="" target="_top">event.stopImmediatePropagation()</a></td><td>
+Keeps the rest of the handlers from being executed and prevents the event from bubbling up the DOM tree.
+     <tr><td><a href="" target="_top">event.stopPropagation()</a></td><td>
+Prevents the event from bubbling up the DOM tree, preventing any parent handlers from being notified of the event.</td></tr>
+     <tr><td><a href="" target="_top">event.isDefaultPrevented()</a></td><td>
+Returns whether event.preventDefault() was ever called on this event object.</td></tr>
+     <tr><td><a href="" target="_top">event.isImmediatePropagationStopped()</a></td><td>
+Returns whether event.stopImmediatePropagation() was ever called on this event object.</td></tr>
+     <tr><td><a href="" target="_top">event.isPropagationStopped()</a></td><td>
+Returns whether event.stopPropagation() was ever called on this event object.</td></tr>
+
+</table>
 
  * DOM
 
