@@ -12,6 +12,7 @@
 * <a href="html.html">HTML</a>
 * <a href="cxx.html">C/C++</a>
 * <a href="perl.html">Perl</a>
+* <a href="android.html">Android</a>
 
 ## Virtualization
 * <a href="openstack.html">OpenStack</a>
