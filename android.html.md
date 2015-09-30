@@ -24,5 +24,11 @@
   The component that responds to system-wide broadcast announcements. 
 
 ## Android Studio
-* manifests/AndroidManafest.xml: define Activity and Resource Access Permissions
-* java/package/MainActivity:[Activity](https://developer.android.com/guide/components/activities.html): Main window, UI components and handlers. The resources are from res/* (layout/activity_main.xml: UI), and accessible via R.id*.
+* manifests/AndroidManafest.xml:
+
+  define Activity and Resource Access Permissions
+* java/package/MainActivity:[Activity](https://developer.android.com/guide/components/activities.html):
+
+  Main window, UI components and handlers. The resources are from res/* (layout/activity_main.xml: UI), and accessible via R.id*.
+
+* [Timer](https://developer.android.com/reference/java/util/Timer.html) [schedule(TimerTask task)]  and [TimerTask](https://developer.android.com/reference/java/util/TimerTask.html) [run()/cancel()]
